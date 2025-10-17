@@ -5,14 +5,14 @@ import java.util.Scanner
 fun main() {
     print("Enter field size > ")
     val scanner = Scanner(System.`in`)
-    val size = scanner.nextInt();
+    val size = scanner.nextInt()
 
     val array = Array(size) { Array (size) { "." } }
     val display = Array(size) { Array(size) { "." } }
 
     print("How many mines do you want on the field? > ")
     val scanner1 = Scanner(System.`in`)
-    val mineCount = scanner1.nextInt();
+    val mineCount = scanner1.nextInt()
 
     var placed = 0
     while (placed < mineCount) {

@@ -11,7 +11,7 @@ fun main() {
 
     print("How many mines do you want on the field? > ")
     val scanner1 = Scanner(System.`in`)
-    val mineCount = scanner1.nextInt();
+    val mineCount = scanner1.nextInt()
 
     var placed = 0
     while (placed < mineCount) {
